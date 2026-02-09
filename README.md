@@ -1,16 +1,21 @@
-# React + Vite
+# Weather App - React & Open-Meteo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A  weather application built with **React** and **Tailwind CSS**. It uses API chaining to transform a text search into geographic coordinates, then into precise weather data.
 
-Currently, two official plugins are available:
+## Features
+- **City Search**: Automatic geocoding via the Open-Meteo API.
+- **Real-time Data**: Temperature, wind speed, and weather conditions.
+- **Dynamic Design**: The application's background color adapts based on the weather (sun, clouds, rain, etc.).
+- **Responsive Interface**: Styled with Tailwind CSS.
+- **Optimized UX**: Handles loading states and errors (city not found).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Technologies Used
+- [React](https://reactjs.org/) (Vite)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Open-Meteo API](https://open-meteo.com/) (Geocoding + Forecasts)
 
-## React Compiler
+## Installation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+   ```bash
+   npm install
+   npm run dev
